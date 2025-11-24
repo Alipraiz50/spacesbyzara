@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+
+/* --- 1. DEFINE YOUR COLORS & FONTS HERE --- */
+:root {
+  /* CHANGE THESE HEX CODES TO CHANGE YOUR SITE COLORS */
+  --color-gold: #D4AF37;       /* The main luxury gold */
+  --color-charcoal: #0a0a0a;   /* Dark background */
+  --color-stone: #F5F5F0;      /* Light grey background */
+  --color-white: #ffffff;
+}
+
+/* --- 2. GLOBAL DEFAULTS --- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* This ensures the sans-serif font is the default */
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background-color: var(--color-white);
+  color: var(--color-charcoal);
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: white;
+}
+
+/* --- 3. CUSTOM CLASSES (Since you don't have tailwind.config.js) --- */
+
+/* Gold Utilities */
+.text-gold {
+  color: var(--color-gold);
+}
+.bg-gold {
+  background-color: var(--color-gold);
+}
+.border-gold {
+  border-color: var(--color-gold);
+}
+.hover\:text-gold:hover {
+  color: var(--color-gold);
+}
+.hover\:bg-gold:hover {
+  background-color: var(--color-gold);
+}
+.hover\:border-gold:hover {
+  border-color: var(--color-gold);
+}
+.focus\:ring-gold:focus {
+  --tw-ring-color: var(--color-gold);
+}
+
+/* Charcoal (Dark) Utilities */
+.text-charcoal {
+  color: var(--color-charcoal);
+}
+.bg-charcoal {
+  background-color: var(--color-charcoal);
+}
+
+/* Stone (Light Grey) Utilities */
+.bg-stone {
+  background-color: var(--color-stone);
+}
+
+/* Fonts */
+/* This connects to the font loaded in layout.js */
+.font-serif {
+  font-family: var(--font-serif), serif; 
+}
+.font-sans {
+  font-family: var(--font-sans), sans-serif;
+}
